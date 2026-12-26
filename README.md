@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Merhaba, ben Veysel Vas. Yazılım Geliştirici &amp; SEO Stratejisti" width="100%">
+<img src="assets/kis-sahnesi.svg" alt="Merhaba, ben Veysel Vas. Yazılım Geliştirici &amp; SEO Stratejisti" width="100%">
 
 <p><b>Yazılım Geliştirici & SEO Stratejisti</b> · Software Developer & SEO Strategist</p>
 
