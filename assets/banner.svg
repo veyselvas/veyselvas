@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Veysel Vas</title>
+  <desc id="d">Arama kutusuna "yazılım geliştirici &amp; seo stratejisti" yazılıyor.</desc>
+  <style>
+    .ad { font: 800 84px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -2.5px; fill: #ffffff; }
+    .sorgu { font: 500 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #111111; }
+    .pencere { animation: yaz 10s steps(37) infinite; }
+    .imlec { fill: #0554f2; animation: yaz 10s steps(37) infinite, kirp 1s step-end infinite; }
+    @keyframes yaz { 0%, 5% { transform: translateX(-444px); } 30%, 100% { transform: translateX(0); } }
+    @keyframes kirp { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pencere, .imlec { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="nokta" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity=".16"/>
+    </pattern>
+    <clipPath id="kutu"><rect width="800" height="250" rx="18"/></clipPath>
+    <clipPath id="yazi"><rect class="pencere" x="182" y="158" width="446" height="40"/></clipPath>
+  </defs>
+  <g clip-path="url(#kutu)">
+    <rect width="800" height="250" fill="#0554f2"/>
+    <rect width="800" height="250" fill="url(#nokta)"/>
+  </g>
+  <text class="ad" x="400" y="114" text-anchor="middle">Veysel Vas</text>
+  <rect x="120" y="150" width="560" height="56" rx="28" fill="#ffffff"/>
+  <circle cx="152" cy="176" r="8" fill="none" stroke="#0554f2" stroke-width="2.6"/>
+  <line x1="158" y1="182" x2="165" y2="189" stroke="#0554f2" stroke-width="2.6" stroke-linecap="round"/>
+  <text class="sorgu" x="182" y="185" textLength="444" lengthAdjust="spacingAndGlyphs" clip-path="url(#yazi)">yazılım geliştirici &amp; seo stratejisti</text>
+  <rect class="imlec" x="630" y="166" width="2.6" height="24"/>
+</svg>
