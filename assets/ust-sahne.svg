@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" role="img" aria-labelledby="t d">
   <title id="t">Veysel Vas</title>
-  <desc id="d">Karlı bir kış sahnesi: solda Veysel Vas, Yazılım Geliştirici ve SEO Stratejisti yazısı; sağda üstünde penguen oturan bir terminal penceresi.</desc>
+  <desc id="d">Karlı bir kış sahnesi: solda Veysel Vas, Yazılım Geliştirici ve SEO Stratejisti yazısı; sağda üstünde penguen oturan, uzmanlık alanlarını ve araçları yazan bir terminal penceresi.</desc>
   <style>
     text { font-family: "Avenir Next", "Segoe UI", Ubuntu, Roboto, Helvetica, Arial, sans-serif; }
     .selam { font-size: 17px; font-weight: 600; fill: #4d5f77; }
     .ad { font-size: 66px; font-weight: 700; letter-spacing: -2px; fill: #14243a; }
-    .unvan { font-size: 17.5px; font-weight: 600; fill: #1f4e8c; }
+    .unvan { font-size: 20px; font-weight: 600; fill: #1f4e8c; }
     .cubuk { font-size: 12.5px; font-weight: 600; fill: #ffffff; }
-    .ekran text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, "Ubuntu Mono", monospace; fill: #14243a; }
+    .ekran text { font: 15px ui-monospace, SFMono-Regular, Menlo, Consolas, "Ubuntu Mono", monospace; fill: #14243a; }
     .ekran .dolar { fill: #a86400; font-weight: 700; }
     .ekran .komut { fill: #1f4e8c; font-weight: 700; }
     .imlec { fill: #1f4e8c; }
@@ -18,19 +18,19 @@
     .d2 { fill: #6f9fd0; animation: dalga 12s linear infinite reverse; }
     .d3 { fill: #1f4e8c; animation: dalga 9s linear infinite; }
     .kanat { transform-origin: 21px -6px; animation: salla 6s ease-in-out infinite; }
-    .p1 { animation: yaz1 12s steps(6) infinite; }
-    .i1 { opacity: 0; animation: im1 12s steps(6) infinite; }
+    .p1 { animation: yaz1 12s steps(8) infinite; }
+    .i1 { opacity: 0; animation: im1 12s steps(8) infinite; }
     .c1 { animation: gor1 12s step-end infinite; }
-    .p2 { animation: yaz2 12s steps(8) infinite; }
-    .i2 { opacity: 0; animation: im2 12s steps(8) infinite; }
+    .p2 { animation: yaz2 12s steps(7) infinite; }
+    .i2 { opacity: 0; animation: im2 12s steps(7) infinite; }
     .c2 { animation: gor2 12s step-end infinite; }
     .i3 { animation: kirp 1s step-end infinite; }
     @keyframes suzul { to { transform: translateX(34px); } }
-    @keyframes dus { to { transform: translate(16px, 336px); } }
+    @keyframes dus { to { transform: translate(16px, 346px); } }
     @keyframes dalga { to { transform: translateX(-300px); } }
     @keyframes salla { 0%, 78%, 100% { transform: rotate(0deg); } 83%, 93% { transform: rotate(-38deg); } 88% { transform: rotate(-12deg); } }
-    @keyframes yaz1 { 0%, 5% { transform: translateX(-47px); } 11%, 100% { transform: translateX(0); } }
-    @keyframes im1 { 0%, 5% { opacity: 1; transform: translateX(0); } 11%, 14% { opacity: 1; transform: translateX(47px); } 14.01%, 100% { opacity: 0; transform: translateX(47px); } }
+    @keyframes yaz1 { 0%, 5% { transform: translateX(-72px); } 11%, 100% { transform: translateX(0); } }
+    @keyframes im1 { 0%, 5% { opacity: 1; transform: translateX(0); } 11%, 14% { opacity: 1; transform: translateX(72px); } 14.01%, 100% { opacity: 0; transform: translateX(72px); } }
     @keyframes gor1 { 0% { opacity: 0; } 14%, 100% { opacity: 1; } }
     @keyframes yaz2 { 0%, 20% { transform: translateX(-63px); } 28%, 100% { transform: translateX(0); } }
     @keyframes im2 { 0%, 13.99% { opacity: 0; transform: translateX(0); } 14%, 20% { opacity: 1; transform: translateX(0); } 28%, 31% { opacity: 1; transform: translateX(63px); } 31.01%, 100% { opacity: 0; transform: translateX(63px); } }
@@ -42,10 +42,10 @@
     <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#cfe4f7"/><stop offset=".45" stop-color="#e6f1fb"/><stop offset=".85" stop-color="#f7fbff"/>
     </linearGradient>
-    <clipPath id="cerceve"><rect width="800" height="320" rx="16"/></clipPath>
-    <clipPath id="pencere"><rect x="452" y="70" width="322" height="156" rx="12"/></clipPath>
-    <clipPath id="k1"><rect class="p1" x="484" y="114" width="47" height="20"/></clipPath>
-    <clipPath id="k2"><rect class="p2" x="484" y="158" width="63" height="20"/></clipPath>
+    <clipPath id="cerceve"><rect width="800" height="330" rx="16"/></clipPath>
+    <clipPath id="pencere"><rect x="440" y="70" width="338" height="162" rx="12"/></clipPath>
+    <clipPath id="k1"><rect class="p1" x="474" y="112" width="72" height="22"/></clipPath>
+    <clipPath id="k2"><rect class="p2" x="474" y="158" width="63" height="22"/></clipPath>
     <path id="bulut" d="M30 60C8 60 6 34 28 32 32 8 66 4 76 24c16-12 40-2 38 16 20-2 24 20 6 20z"/>
     <g id="cam">
       <path d="M27 74h6v16h-6z" fill="#7a5a3c"/>
@@ -68,11 +68,12 @@
     </g>
   </defs>
   <g clip-path="url(#cerceve)">
-    <rect width="800" height="320" fill="url(#gok)"/>
+    <rect width="800" height="330" fill="url(#gok)"/>
     <circle cx="408" cy="46" r="64" fill="#fff0c8" fill-opacity=".3"/><circle cx="408" cy="46" r="43" fill="#ffecb8" fill-opacity=".5"/><circle cx="408" cy="46" r="29" fill="#ffe7a6"/>
     <g transform="translate(40 22) scale(.78)"><use class="bulut" href="#bulut"/></g>
     <g transform="translate(250 18) scale(.5)" opacity=".9"><use class="bulut b2" href="#bulut"/></g>
     <g transform="translate(556 8) scale(.66)"><use class="bulut b2" href="#bulut"/></g>
+    <g transform="translate(0 10)">
     <svg x="0" y="226" width="800" height="76" viewBox="0 0 1200 220" preserveAspectRatio="none">
       <path d="M0 120C90 90 150 40 230 30s120 50 200 56 130-60 220-66 130 62 230 66 130-46 200-44 90 34 120 44v134H0z" fill="#dbe9f6"/>
       <path d="M0 118c120-40 200-46 320-22s220 24 330-6 200-18 300 8 170 0 250-18v140H0z" fill="#fff"/>
@@ -92,6 +93,7 @@
     <svg x="0" y="276" width="800" height="44" viewBox="0 0 1200 150" preserveAspectRatio="none">
       <path class="d3" d="M0 80q150-36 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V150H0z"/>
     </svg>
+    </g>
     <circle class="kar" cx="339" cy="-6" r="2" style="animation-duration:12.2s;animation-delay:-0.6s"/>
     <circle class="kar" cx="556" cy="-6" r="1.6" style="animation-duration:11.9s;animation-delay:-0.7s"/>
     <circle class="kar" cx="527" cy="-6" r="2" style="animation-duration:9.3s;animation-delay:-4.0s"/>
@@ -113,31 +115,31 @@
     <circle class="kar" cx="329" cy="-6" r="2.4" style="animation-duration:14.6s;animation-delay:-8.7s"/>
     <circle class="kar" cx="601" cy="-6" r="3" style="animation-duration:9.6s;animation-delay:-0.9s"/>
   </g>
-  <text class="selam" x="226" y="100" text-anchor="middle">Merhaba, ben</text>
-  <text class="ad" x="226" y="160" text-anchor="middle">Veysel Vas</text>
-  <text class="unvan" x="226" y="194" text-anchor="middle">Yazılım Geliştirici &amp; SEO Stratejisti</text>
-  <rect x="452" y="70" width="322" height="156" rx="12" fill="#ffffff"/>
-  <rect x="452" y="70" width="322" height="34" fill="#1f4e8c" clip-path="url(#pencere)"/>
-  <rect x="452" y="70" width="322" height="156" rx="12" fill="none" stroke="#1f4e8c" stroke-width="2"/>
-  <text class="cubuk" x="468" y="96">veysel@github: ~</text>
+  <text class="selam" x="220" y="102" text-anchor="middle">Merhaba, ben</text>
+  <text class="ad" x="220" y="162" text-anchor="middle">Veysel Vas</text>
+  <text class="unvan" x="220" y="198" text-anchor="middle">Yazılım Geliştirici &amp; SEO Stratejisti</text>
+  <rect x="440" y="70" width="338" height="162" rx="12" fill="#ffffff"/>
+  <rect x="440" y="70" width="338" height="34" fill="#1f4e8c" clip-path="url(#pencere)"/>
+  <rect x="440" y="70" width="338" height="162" rx="12" fill="none" stroke="#1f4e8c" stroke-width="2"/>
+  <text class="cubuk" x="456" y="96">veysel@github: ~</text>
   <g class="ekran">
-    <text class="dolar" x="468" y="128">$</text>
-    <text class="komut" x="484" y="128" textLength="47" lengthAdjust="spacingAndGlyphs" clip-path="url(#k1)">whoami</text>
-    <rect class="imlec i1" x="485" y="117" width="7" height="14"/>
+    <text class="dolar" x="456" y="128">$</text>
+    <text class="komut" x="474" y="128" textLength="72" lengthAdjust="spacingAndGlyphs" clip-path="url(#k1)">uzmanlik</text>
+    <rect class="imlec i1" x="475" y="115" width="8" height="16"/>
     <g class="c1">
-      <text x="468" y="150">Veysel Vas</text>
-      <text class="dolar" x="468" y="172">$</text>
+      <text x="456" y="151">Backend · Otomasyon · Teknik SEO</text>
+      <text class="dolar" x="456" y="174">$</text>
     </g>
-    <text class="komut" x="484" y="172" textLength="63" lengthAdjust="spacingAndGlyphs" clip-path="url(#k2)">uzmanlik</text>
-    <rect class="imlec i2" x="485" y="161" width="7" height="14"/>
+    <text class="komut" x="474" y="174" textLength="63" lengthAdjust="spacingAndGlyphs" clip-path="url(#k2)">araclar</text>
+    <rect class="imlec i2" x="475" y="161" width="8" height="16"/>
     <g class="c2">
-      <text x="468" y="194">Backend · Otomasyon · Teknik SEO</text>
-      <text class="dolar" x="468" y="216">$</text>
-      <rect class="imlec i3" x="485" y="205" width="7" height="14"/>
+      <text x="456" y="197">Python · Node.js · Search Console</text>
+      <text class="dolar" x="456" y="220">$</text>
+      <rect class="imlec i3" x="475" y="207" width="8" height="16"/>
     </g>
   </g>
-  <svg x="444" y="57" width="338" height="25" viewBox="0 0 540 34" preserveAspectRatio="none">
+  <svg x="432" y="57" width="354" height="25" viewBox="0 0 540 34" preserveAspectRatio="none">
     <path d="M2 20C2 8 14 6 30 7 90 2 150 9 210 6s130-5 190 0 90-2 112 1c18 0 26 5 26 14 0 8-14 8-18 2-6-6-18-4-22 3-6 9-20 7-24-1-8-9-40-7-48 0-8 8-26 7-32 0-14-8-60-6-72 1-8 7-22 6-28-1-16-7-66-6-78 1-6 10-22 9-28 0-14-7-62-7-74 0-8 7-24 6-30-1-14-6-50-5-60 1-6 9-20 8-24-1-8-4-28 6-28-5z" fill="#fff" stroke="#c9dcee" stroke-width="1"/>
   </svg>
-  <use href="#penguen" transform="translate(728 37) scale(.74)"/>
+  <use href="#penguen" transform="translate(734 37) scale(.74)"/>
 </svg>

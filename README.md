@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/kis-sahnesi.svg" alt="Merhaba, ben Veysel Vas. Yazılım Geliştirici &amp; SEO Stratejisti" width="100%">
+<p><img src="assets/ust-sahne.svg" alt="Merhaba, ben Veysel Vas. Yazılım Geliştirici &amp; SEO Stratejisti" width="100%"></p>
 
 <p>Backend sistemleri, veri otomasyonları ve hızlı çalışan web siteleri geliştiriyorum.<br>Yazılımı teknik SEO ile birlikte ele alıyorum: site hem sorunsuz çalışsın hem aramada bulunsun.</p>
 
@@ -77,8 +77,4 @@ Doğal backlink profili, harita görünürlüğü ve teknik denetim (audit).
   <img src="https://img.shields.io/badge/Ahrefs-0044FF?style=for-the-badge" alt="Ahrefs" />
   <img src="https://img.shields.io/badge/Semrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white" alt="Semrush" />
   <img src="https://img.shields.io/badge/Screaming_Frog-2D8C3C?style=for-the-badge" alt="Screaming Frog" />
-</p>
-
-<p align="center">
-  <a href="https://veyselvas.com.tr"><img src="assets/alt-sahne.svg" alt="veyselvas.com.tr" width="100%"></a>
 </p>
