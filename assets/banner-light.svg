@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="t d">
+  <title id="t">Veysel Vas</title>
+  <desc id="d">Arama sıralamasında 10. sıradan 1. sıraya çıkan bir çizgi grafiği.</desc>
+  <style>
+    .ad { font: 700 104px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -3px; fill: #111111; }
+    .et { font: 500 17px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #666666; }
+    .iz { stroke: #d4d4d4; stroke-width: 1; }
+    .yol { fill: none; stroke: #111111; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 480; animation: ciz 1.8s ease-out .2s backwards; }
+    .uc { fill: #d42015; animation: gel .3s ease-out 1.9s backwards; }
+    .serit { fill: #d42015; }
+    @keyframes ciz { from { stroke-dashoffset: 480; } }
+    @keyframes gel { from { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .yol, .uc { animation: none; }
+    }
+  </style>
+  <text class="ad" x="-4" y="132">Veysel Vas</text>
+  <rect class="serit" x="2" y="170" width="76" height="6"/>
+  <g>
+    <line class="iz" x1="748" y1="40" x2="1200" y2="40"/>
+    <line class="iz" x1="748" y1="112" x2="1200" y2="112"/>
+    <line class="iz" x1="748" y1="184" x2="1200" y2="184"/>
+    <text class="et" x="734" y="46" text-anchor="end">1.</text>
+    <text class="et" x="734" y="118" text-anchor="end">5.</text>
+    <text class="et" x="734" y="190" text-anchor="end">10.</text>
+    <polyline class="yol" points="752,184 800,176 846,180 892,158 940,164 986,136 1034,118 1080,96 1128,68 1186,40"/>
+    <circle class="uc" cx="1186" cy="40" r="7"/>
+  </g>
+</svg>

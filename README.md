@@ -1,76 +1,36 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" alt="Veysel Vas" width="100%">
+</picture>
 
-# Merhaba, Ben Veysel Vas 👋
+**Yazılım Geliştirici & SEO Stratejisti** · Software Developer & SEO Strategist
 
-### 🚀 Yazılım Geliştirici & SEO Stratejisti | Software Developer & SEO Strategist
+Backend sistemleri, veri otomasyonları ve hızlı çalışan web siteleri geliştiriyorum. Yazılımı teknik SEO ile birlikte ele alıyorum: site hem sorunsuz çalışsın hem aramada bulunsun.
 
-<p align="center">
-  <a href="https://veyselvas.com.tr"><img src="https://img.shields.io/badge/Website-veyselvas.com.tr-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
-  <a href="https://linkedin.com/in/veyselvas"><img src="https://img.shields.io/badge/LinkedIn-Veysel_Vas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:veysivasvas@gmail.com"><img src="https://img.shields.io/badge/Email-veysivasvas%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="https://veyselvas.com.tr"><img src="https://img.shields.io/badge/Web-veyselvas.com.tr-d42015?style=for-the-badge&labelColor=30363d" alt="Web sitesi: veyselvas.com.tr" /></a>
+<a href="https://linkedin.com/in/veyselvas"><img src="https://img.shields.io/badge/LinkedIn-Veysel_Vas-30363d?style=for-the-badge&labelColor=30363d" alt="LinkedIn: Veysel Vas" /></a>
+<a href="mailto:veysivasvas@gmail.com"><img src="https://img.shields.io/badge/E--posta-veysivasvas%40gmail.com-30363d?style=for-the-badge&labelColor=30363d" alt="E-posta: veysivasvas@gmail.com" /></a>
 
-<p align="center">
-  <em>Modern backend mimarileri, veri odaklı otomasyonlar ve yüksek performanslı web çözümleri geliştiriyorum. Yazılım geliştirme süreçlerimi teknik SEO, semantik bilgi mimarisi ve algoritma dinamikleriyle birleştirerek uçtan uca organik büyüme sağlayan ölçeklenebilir sistemler inşa ediyorum.</em>
-</p>
+## Yazılım ve otomasyon
 
-</div>
+- **Backend ve API:** Node.js, Express ve Fastify ile RESTful API'ler, servisler ve Strapi tabanlı headless CMS kurulumları.
+- **Yapay zekâ ve otomasyon:** LLM API entegrasyonları, veri toplama (scraping) botları ve Python ile iş akışları.
+- **Veri entegrasyonu ve raporlama:** Periyodik SERP takibi, rakip analizi ve sistemler arası veri aktarımı için özel scriptler.
 
----
+## SEO ve büyüme
 
-<h3 align="center">📌 Uzmanlık Alanları & Neler Yapıyorum?</h3>
+- **Teknik SEO ve performans:** Core Web Vitals, tarama bütçesi (crawl budget) ve yapısal veri iyileştirmeleri; sayfa hızı ve dizinleme kalitesi.
+- **Anahtar kelime ve arama niyeti:** Veriye dayalı analizle dönüşüm getiren arama terimlerini belirleme, büyüme planı çıkarma.
+- **İçerik stratejisi:** Bilgi mimarisine ve arama motorlarına uygun içerik kurgusu.
+- **Otorite, yerel SEO ve danışmanlık:** Doğal backlink profili, harita görünürlüğü ve teknik denetim (audit).
 
-<h4 align="center">💻 Yazılım & Otomasyon</h4>
+## Teknolojiler ve araçlar
 
-* ⚡ **Modern Backend & API Sistemleri:** Node.js, Express ve Fastify altyapılarıyla yüksek performanslı RESTful API'ler, servisler ve headless CMS (Strapi) mimarileri kurguluyorum.
-* 🤖 **Yapay Zekâ & Süreç Otomasyonu:** LLM/AI API entegrasyonları, otonom veri toplama (scraping) botları ve Python tabanlı iş akışı boru hatları geliştiriyorum.
-* 🔄 **Veri Entegrasyonları & Raporlama:** Periyodik SERP takibi, rakip analizi ve sistemler arası veri aktarımını özel scriptlerle otomatikleştiriyorum.
+**Yazılım**
 
-<h4 align="center">🔍 SEO & Büyüme Stratejisi</h4>
+<img src="https://img.shields.io/badge/Python-30363d?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Node.js-30363d?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Fastify-30363d?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" /> <img src="https://img.shields.io/badge/Express.js-30363d?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" /> <img src="https://img.shields.io/badge/Strapi-30363d?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi" /> <img src="https://img.shields.io/badge/Git-30363d?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
-* ⚙️ **Teknik SEO & Web Performansı:** Altyapıları Core Web Vitals metrikleri, tarama bütçesi (crawl budget) ve semantik veri standartlarına göre optimize ederek maksimum sayfa hızı ve dizinleme kalitesi sağlıyorum.
-* 🎯 **Anahtar Kelime & Arama Niyeti Mimarisi:** Veri odaklı analizlerle yüksek dönüşüm getiren arama terimlerini modelliyor, stratejik büyüme haritaları çıkarıyorum.
-* ✍️ **Semantik İçerik Stratejisi:** Bilgi mimarisine ve arama motoru algoritmalarına tam uyumlu içerik kurguları üretiyorum.
-* 🔗 **Otorite, Yerel SEO & Danışmanlık:** Doğal backlink profili, harita görünürlüğü ve teknik denetim (audit) süreçleriyle markalara uçtan uca organik büyüme danışmanlığı sunuyorum.
+**SEO ve analiz**
 
----
-
-<h3 align="center">🛠️ Teknolojiler & Araçlar</h3>
-
-<p align="center"><strong>Yazılım & Altyapı</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Strapi-2E7EEA?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-<p align="center"><strong>SEO, Veri & Analiz</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Search%20Console-458CF5?style=for-the-badge&logo=google&logoColor=white" alt="Google Search Console" />
-  <img src="https://img.shields.io/badge/Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
-  <img src="https://img.shields.io/badge/Ahrefs-0044FF?style=for-the-badge" alt="Ahrefs" />
-  <img src="https://img.shields.io/badge/Semrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white" alt="Semrush" />
-  <img src="https://img.shields.io/badge/Screaming_Frog-2D8C3C?style=for-the-badge" alt="Screaming Frog" />
-</p>
-
----
-
-<h3 align="center">📊 GitHub İstatistikleri & Katkı Özeti</h3>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=veyselvas&theme=radical&v=2" alt="GitHub Profil Özeti" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=veyselvas&theme=radical&hide_border=true&v=2" alt="Katkı Serisi" />
-</p>
-
----
-
-<div align="center">
-  <sub>© Veysel Vas · Yazılım Geliştirici & SEO Stratejisti</sub>
-</div>
-
+<img src="https://img.shields.io/badge/Search_Console-30363d?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console" /> <img src="https://img.shields.io/badge/Analytics-30363d?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics" /> <img src="https://img.shields.io/badge/Ahrefs-30363d?style=for-the-badge" alt="Ahrefs" /> <img src="https://img.shields.io/badge/Semrush-30363d?style=for-the-badge&logo=semrush&logoColor=white" alt="Semrush" /> <img src="https://img.shields.io/badge/Screaming_Frog-30363d?style=for-the-badge" alt="Screaming Frog" />
